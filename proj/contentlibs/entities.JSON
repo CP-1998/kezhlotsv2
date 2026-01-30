@@ -1,0 +1,60 @@
+{
+    "Kezhlots": {
+        "kezhlot drone": {
+            "hp": 20,
+            "armor": 3,
+            "sanity": 5,
+            "desc": "A lowly worker drone. Its wings buzz with a nervous energy, and its skin hangs loosely."
+        },
+        "kezhlot warrior": {
+            "hp": 50,
+            "armor": 5,
+            "sanity": 15,
+            "desc": "A muscular Kezhlot bred for combat. Chitin plates are fused painfully with its flesh."
+        },
+        "kezhlot scavenger": {
+            "hp": 30,
+            "armor": 2,
+            "sanity": 8,
+            "desc": "A gaunt figure scrounging for parts. Its compound eyes twitch erratically."
+        },
+        "kezhlot matriarch": {
+            "hp": 150,
+            "armor": 10,
+            "sanity": 50,
+            "desc": "A towering figure. Her voice sounds like a thousand screaming souls."
+        },
+        "human thrall": {
+            "hp": 20,
+            "armor": 0,
+            "sanity": 5,
+            "desc": "A human thralled to a local Kezhlot matriarch. Any semblance of agency or humanity is long gone. In its place, a mindless directive—one goal: to advance the Kezhlot hivemind's position by any means."
+        }
+    },
+    "Mutated Creature": {
+        "mutated dog": {
+            "hp": 20,
+            "armor": 0,
+            "sanity": 5,
+            "desc": "A bloated, tendril-crowned dog with a human-like face. It hisses and growls menacingly, between sounds of gurgling and whimpers. You'd almost feel sorry for it, if it weren't trying to kill you."
+        },
+        "mutated coyote": {
+            "hp": 25,
+            "armor": 0,
+            "sanity": 5,
+            "desc": "A mutated coyote. It hisses and growls menacingly. Beware: coyotes never travel alone."
+        },
+        "mutated mountain lion": {
+            "hp": 30,
+            "armor": 0,
+            "sanity": 5,
+            "desc": "A mutated mountain lion. It retains its feline form somewhat, but two large, flesh-like tendrils grow from its front haunches. Be cautious with this one, it is quick and extremely dangerous."
+        },
+        "mutated bear": {
+            "hp": 50,
+            "armor": 0,
+            "sanity": 5,
+            "desc": "A mutated bear. A hulking, writhing mass that hardly even looks like a bear at all. You can only tell its a bear by the shape of its head. It *will* kill you if you aren't prepared for it."
+        }
+    }
+}
